@@ -1,7 +1,8 @@
 Ethical Business Plan
-1A) Company Name: TrueMatch
 
-1B) Long-Term Vision Statement:
+Company Name: TrueMatch
+
+Long-Term Vision Statement:
 
 TrueMatch aims to provide high quality anti-cheat software to ensure all players experience fair competitive gameplay in cutting edge graphics, massive scale, and high production (AAA) first-person shooter (FPS) video games.
 
@@ -14,7 +15,7 @@ Idea Origination : Purpose/Values/Mission
 Key Questions :  Strategy with Ethical Impacts & Ethical Safeguards
 
 
-1C) OKR's:
+OKR's:
 
 [Project 4.pdf](https://github.com/user-attachments/files/34450160/Project.4.pdf)
 
