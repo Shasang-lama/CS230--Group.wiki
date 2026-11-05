@@ -21,8 +21,4 @@ Strategy with Ethical Impacts & Ethical Safeguards:
 
 OKR's:
 
-[Project 4.pdf](https://github.com/user-attachments/files/34450160/Project.4.pdf)
 
-[Project 4 (1).pdf](https://github.com/user-attachments/files/34450230/Project.4.1.pdf)
-
-[Project 4 (2).pdf](https://github.com/user-attachments/files/34450257/Project.4.2.pdf)
