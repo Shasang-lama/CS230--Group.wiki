@@ -10,9 +10,13 @@ Goals:
 
 TrueMatch strives for quality and efficiency, with all efforts supporting the company’s foundational goals: becoming a top choice for anti-cheat software for gaming studios and establishing the industry gold standard. There are many studios that produce a level of anti-cheat software, however all fall short in some manner. Some notable companies are Easy Anti-Cheat and BattleEye, and both are strong competitors within the industry [1]. However, both companies struggle with one common factor, kernel-level monitoring [2]. Kernel-level monitoring leads to performance degradation due to the expensive CPU resource cost, which takes away from necessary resources to properly run a game [2]. Along with performance degradation comes security concerns, due to many anti-cheat software not being open-source [2]. This security concern is important because players are unaware of what exactly the client is scanning which makes data collection and safeguards unclear. TrueMatch aims to improve kernel-level monitoring by research and development to ensure little to no performance degradation which the company hopes will lead to an industry gold standard.
 
-Idea Origination : Purpose/Values/Mission
+Idea Origination :
 
-Key Questions :  Strategy with Ethical Impacts & Ethical Safeguards
+Purpose/Values/Mission : 
+
+Key Questions :  
+
+Strategy with Ethical Impacts & Ethical Safeguards: 
 
 
 OKR's:
