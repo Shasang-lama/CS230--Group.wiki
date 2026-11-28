@@ -120,6 +120,9 @@ TrueMatch's goal is to be viewed by its customers and the public as a company th
 
 
 #### **Motivation**
+Truematch strives to work in an environment where people are curious, speak up, and take pride in solving hard technical problems, for instance, making kernel-level monitoring run with little to no performance loss. We want to encourage open discussion of false bans and mistakes, careful testing before releasing updates, and reasonable deadlines so engineers can do careful work. We also love hearing from gamers themselves, because many of us have felt the frustration of lag in a competitive match or of an unfair ban.
+
+Truematch fears a company culture that rushes, hides problems, or treats players as data instead of people. We are cautious about over-monitoring and unclear data collection that can make players distrust other anti-cheat tools, as well as the data leaks that can follow. This company tries to avoid being a blame-focused workplace where employees hide mistakes and face pressure to hit targets, which leads to careless decisions about bans. To avoid these outcomes, we will use clear telemetry rules, limit access to player data, and reward employees who report problems early. These concerns and passions drive us to work carefully, openly, and with the players at the center.
 
 #### **Summary**
 
