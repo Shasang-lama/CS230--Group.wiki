@@ -26,10 +26,10 @@ The company’s objective is to give competitive gamers peace of mind, ensuring 
 
 ## **Strategy with Ethical Impacts & Ethical Safeguards**
 
-### OKR1: Ship Anti-Cheat software to two major gaming studios
+### OKR1
 - **Objective:** TrueMatch will ship anti-cheat software to the market by successfully integrating with two major gaming studios. 
 - **Key Result:** The product will ship with complete API documentation and SDK packaging to allow for seamless integration. 
-#### Metric(s) with Experimentation
+#### OKR1: Metric(s) with Experimentation
 - Total time to first build
   - This will measure the total number of hours or days it will require a partner to successfully import TrueMatch SDK, utilize API features, and compile a functional build in their environment
 - API Documentation Usability score
@@ -58,12 +58,6 @@ There are some scenarios where this can arise, such as but not limited to:
 - False-Positive bans: If a player uses a legitimate, non-cheat signature software and is banned, then the player loses access to a legit purchased game if the studio does not reverse the ban.
 - Data Breach: If an attacker finds a vulnerability within the client and is able to access cloud services that contain player information, list of third-party software, and behavior telemetry.
 - Minor players: There’s a risk that minor’s data is being collected under privacy policies in which they can not consent to. This raises a major risk and concern for data protection under local laws.
-
-| **Stakeholder** | **Financial Risk** | **Privacy Risk** | **Conflicting Interest** | **Violating of Rights** |
-| :--: | :--: | :--: | :--: | :--: |
-| Players | Low | High | Mid | Mid |
-| Game Studios | High | Mid | High | Low |
-| Startup - TrueMatch | High | Low | Mid | Low |
 
 **Players**
 - **Financial(Mid):** No direct payment to TrueMatch but false bans could mean loss of digital library if studios do not reverse wrongful bans.
@@ -110,6 +104,19 @@ To ensure company and teams are adhering to safeguards, the following will be im
 - Implement surveys to track user comfortability with privacy policies while also tracking any privacy related support tickets
 
 ### OKR2
+- **Objective:** TrueMatch will stop cheaters quickly while making sure every ban is accurate, explained, and to ensure it’s fair
+- **Key Results (by end of year two):**
+  - 95% of confirmed cheaters are planned to be banned within 24 hours of being detected
+  - The wrongful-ban rate is to stay below 1%
+  - 100% of bans notices will exsp[lain the violation category and will explain how to appeal the ban
+  - 90% of appeals are answered within 48 hours and 100% within a couple of days
+
+This OKR puts together both Projects 3 OKRs: one focused on banning cheaters quickly and one focused on transparency and fairness. We put them together because speed and fairness are usually paired together, and the company has to manage both at the same time. Fast bans protect honest players and the studio pays us but the issue is a wrongful fast ban is something that can ruin the trust between the gaming studio and TrueMatch. This OKR answers the exact question we are trying to answer which is “what is the appeal process for a false ban?”
+
+The stakeholders are players who are mainly teens and young adults between 13 and 35 and usually use older or budget PC’s; the game studios that pay for our service; TrueMatch’s reviewers, who handle the cases; and regulators that enforce the privacy laws like the California Consumer Privacy Act and COPPA. Studios want cheaters to be removed quickly, players want to be treated fairly, and reviewers are between the speed targets and the careful decisions the anti cheats make.
+#### OKR2: Metric(s) with Experimentation
+
+
 ### OKR3
 
 
