@@ -33,84 +33,65 @@ The company’s objective is to give competitive gamers peace of mind, ensuring 
 
 </div>
 
-- **Objective:** TrueMatch will ship anti-cheat software to the market by successfully integrating with two major gaming studios. 
-- **Key Result:** The product will ship with complete API documentation and SDK packaging to allow for seamless integration. 
+- **Objective:** TrueMatch will ship anti-cheat software to the market by successfully integrating with two major gaming studios.
+- **Key Result (by the end of year one):**
+  - The product will ship with complete API documentation and SDK packaging to allow for seamless integration across two partner studios.
+
+This OKR establishes TrueMatch's foundational market entry and developer adoption strategy. By prioritizing clean integration tools from launch, TrueMatch ensures partner studios can deploy kernel-level protection without introducing instability. This directly addresses how the anti-cheat system will be integrated to ensure game developers also follow ethical guidelines.
+
+**Key Stakeholders**
+- **Players:** Competitive gamers who rely on stable game builds without crashes or false flags caused by poor studio integration.
+- **Game Studios:** Paying partners who need a fast, reliable integration pipeline to protect game integrity and player retention.
+- **Startup - TrueMatch:** Engineering and developer-relations teams responsible for delivering clear documentation, secure SDKs, and enforceable technical boundaries.
 
 #### OKR1: Metric(s) with Experimentation
 
-- Total time to first build
-  - This will measure the total number of hours or days it will require a partner to successfully import TrueMatch SDK, utilize API features, and compile a functional build in their environment
-- API Documentation Usability score
-  - Partner developers will rate the clarity, completeness, and ease of use of the SDK feature and API reference on a 1-10 scale.
-- Error Frequency Rate
-  - Track the total number of build errors or compilation bottlenecks during partner’s initial SDK implementation
-
-#### OKR1: Experiment Details
-
-TrueMatch will seek two internal or beta-testing companies to try the initial SDK package and API documentation
-- Team 1 will be provided with the standard SDK libraries and API documentation to integrate independently 
-- Team 2 will be provided the same standard SDK package and API documentation, but  will also be provided interactive code snippets, sample templates, and helper scripts
-
-#### OKR1: Measurement and Evaluation
-
-Each team will be tracked on the time it will take to complete a first build, and then record the specific areas that API documentation or the SDK lead to compilation errors. The comparison of each team will reveal the overall SDK package effectiveness while also revealing any discrepancies in API use. This will allow TrueMatch the ability to refine the toolkit prior to full release.
+- **Total Time to First Build:** Measures the total number of hours or days required for a partner studio to import the TrueMatch SDK, utilize API features, and compile a functional build in their environment.
+- **API Documentation Usability Score:** Partner developers rate the clarity, completeness, and ease of use of the SDK features and API reference on a 1–10 scale.
+- **Error Frequency Rate:** Tracks the total number of build errors or compilation bottlenecks encountered during a partner’s initial SDK implementation.
+- **Experiment Details & Evaluation:** TrueMatch will recruit two internal or beta-testing teams to evaluate the initial SDK package and API documentation:
+  - **Group A:** Provided with the standard SDK libraries and API documentation to integrate independently.
+  - **Group B:** Provided with the same standard SDK package and API documentation, supplemented with interactive code snippets, sample templates, and helper scripts.
+  - Each team will be tracked on time to first build and specific documentation or SDK friction points. Comparing both groups will measure toolkit effectiveness and guide refinements prior to full release.
 
 #### OKR1: Ethical Impact
 
-The core ethical impact of developing anti-cheat software is the delicate balance between gameplay integrity and data privacy and control of one’s own hardware. Effective anti-cheat software must monitor system memory and background processes in order to flag any malicious third party software that may alter the current game session. This kind of monitoring raises the risk of surveillance and of system vulnerabilities.
+The core ethical impact of developing anti-cheat software is maintaining the balance between competitive gameplay integrity and a player's data privacy and hardware control. Effective anti-cheat software must monitor system memory and background processes to flag malicious third-party software that alters an active game session, which introduces risks of over-monitoring and system vulnerabilities.
 
-The urge for fair competitive gameplay and system monitoring always sparks the debates of forced unauthorized access. In Van Buren v. United States, a Georgia police sergeant used his valid credentials to access the police department license plate database and exchange information for money [5]. The Supreme Court overall ruled that Van Buren’s actions did not violate the Computer Fraud and Abuse Act (CFAA) and described it as a “gates-up-or-down” lookup. Due to Van Buren possessing valid credentials to the database, he technically did not violate the CFAA but may have violated any internal policies. However, internal policies do not dictate the ruling.
+In *Van Buren v. United States*, a Georgia police sergeant used his valid credentials to access a department license plate database in exchange for money [5]. The Supreme Court ruled that Van Buren’s actions did not violate the Computer Fraud and Abuse Act (CFAA), framing access as a "gates-up-or-down" inquiry—meaning authorized credentials prevented CFAA liability even though his actions violated internal policy [5]. TrueMatch faces an analogous boundary risk: its "gate" is authorized access to a player's system during an active game session. If scope limits exist only in written policy rather than enforced code, the software could overreach and access unauthorized data. Specific risk scenarios include:
+- **False-Positive Bans:** A player running legitimate, non-cheat software is wrongfully flagged and loses access to a purchased game if the studio fails to reverse the ban.
+- **Data Breach:** An attacker exploits a client or cloud vulnerability to access stored player identifiers, third-party software lists, or behavioral telemetry.
+- **Minor Players:** Minors may install protected games under privacy policies to which they cannot legally consent, creating heightened compliance risks under local data protection laws.
 
-The Van Buren v. United States case is inline with the risk that TrueMatch faces. TrueMatch’s a “gate” refers to its access to a personal system to monitor specific patterns within an active game session. If the access is only specified in a policy and not enforced in code, then there is a potential risk that the software could splinter off its main purpose and access unauthorized data. To help prevent any boundary ambiguities, similar to Van Buren’s case, TrueMatch must translate the policy into code that will directly be injected to the client itself.
-
-There are some scenarios where this can arise, such as but not limited to:
-- False-Positive bans: If a player uses a legitimate, non-cheat signature software and is banned, then the player loses access to a legit purchased game if the studio does not reverse the ban.
-- Data Breach: If an attacker finds a vulnerability within the client and is able to access cloud services that contain player information, list of third-party software, and behavior telemetry.
-- Minor players: There’s a risk that minor’s data is being collected under privacy policies in which they can not consent to. This raises a major risk and concern for data protection under local laws.
-
-**Players**
-- **Financial(Mid):** No direct payment to TrueMatch but false bans could mean loss of digital library if studios do not reverse wrongful bans.
-- **Privacy(High):** Software scans memory and background processes on players machines and if a report is made, then it will carry account IDs and telemetry. Players are at a higher risk of data harvesting or from monitoring and some players are minors, which further increases the risk.
-- **Conflicting Interest (Mid):** Players seek privacy and control over their machine, while TrueMatch warrants visibility to keep all matches fair, which players also benefit from.
-- **Violation of Rights (Mid):** TrueMatch demands monitoring to play, so by nature, players will have less control over their systems during an active game session. By limiting what and when the software scans can lower overall risk.
-
-**Game Studios**
-- **Financial (High):** A large volume of false bans or reports of game instability caused by integration can lead to the loss of revenue, player retention, and brand reputation.
-- **Privacy (Low):** Studios will be purchasing the software and not undergo any type of monitoring, so data privacy is not a concern
-- **Conflicting Interest (High):** Studios need to have a delicate balance of high player retention and acquisition but also ensuring fair, yet strict, monitoring to allow for fair gameplay.
-- **Violation of Rights (Low):** Integration control and final ban decision lie within the rights of the studios, making the violation risk fairly low.
-
-**Startup - TrueMatch**
-- **Financial (High):** Revenue will solely depend on successful studio adoption. A breach of security or large false-positive bans could result in liability claims and lost contracts.
-- **Privacy (Mid):** The company will mainly process data and not monitor players directly, however data mishandling could lead to compliance investigations.
-- **Conflicting Interest (Mid):** Conflicts will mainly be internal between engineering team building software while maintaining ethical obligation for security safeguards and management teams pressuring for product release.
-- **Violation of Rights (Low):** The company’s role is to protect players rights and a vulnerable product can introduce hardships
+**Stakeholder Risk Assessment**
+- **Players:**
+  - *Financial (Mid):* No direct payment to TrueMatch, though wrongful bans risk losing access to purchased games and digital libraries.
+  - *Privacy (High):* Client scans memory and background processes, transmitting account IDs and telemetry when flagged; risks increase when players are minors.
+  - *Conflicting Interest (Mid):* Players want full control and privacy on their hardware while still benefiting from fair, cheat-free matches.
+  - *Violation of Rights (Mid):* Mandatory monitoring reduces user control during active gameplay, though strict scope limits mitigate this risk.
+- **Game Studios:**
+  - *Financial (High):* Widespread false bans or game instability caused by SDK integration can damage revenue, player retention, and brand reputation.
+  - *Privacy (Low):* Studios license the software rather than undergoing system monitoring themselves.
+  - *Conflicting Interest (High):* Studios must balance player acquisition and retention against strict enforcement of competitive integrity.
+  - *Violation of Rights (Low):* Studios retain control over integration and final ban enforcement.
+- **Startup - TrueMatch:**
+  - *Financial (High):* Revenue depends on studio adoption; security breaches or high false-positive rates could trigger liability claims and lost contracts.
+  - *Privacy (Mid):* Mishandling transmitted telemetry could prompt regulatory compliance investigations.
+  - *Conflicting Interest (Mid):* Internal tension between engineering teams prioritizing security safeguards and management teams pushing for rapid product release.
+  - *Violation of Rights (Low):* TrueMatch’s mandate is to protect player rights, though an insecure release could introduce harm.
 
 #### OKR1: Ethical Safeguards
 
-Safeguard methods that will assist in removing or reducing ethical impacts are as follows:
+To eliminate or reduce these ethical impacts, TrueMatch will enforce the following safeguards aligned with the ACM Code of Ethics:
 
-**Strict Monitoring execution and Automatic Deletion**
-- TrueMatch anti-cheat client will become active only when a protected game session begins and will completely terminate any processes when the user also ends the gaming session. The ACM Code 1.6, Respect privacy, states that a computing professional must establish clear policies and procedures that will illustrate “what data is being collected and how it is being used” [6].
-- Additionally, ban reports that have been successfully transmitted to cloud services will automatically delete after 30 days or immediately following a human reviewer. Local system memory will also be cleared upon confirmation of cloud server receipt of reports.
-
-**Strict Telemetry Monitoring**
-- TrueMatch software will be hard-coded to collect only specific process identifiers and memory systems that are directly related to known cheat patterns, which aligns with the final section of ACM 1.6 stating that; “Only the minimum amount of personal information necessary should be collected in a system” [6].
-- Any personal files, web history, or other unrelated application data will not be monitored.
-
-In order to successfully implement safeguard methodologies, the following teams will play a crucial role:
-
-**Engineering teams**
-- Main engineering team to build the core anti-cheat product and minimize any false-positives to ensure fair but desirable gaming experience.
-- Security engineering team will assist in further developing and strengthening product against kernel-level attacks and developing strong, and secure transmission pipelines
-- UI/UX and technical writers will assist in creating clear user agreements and ensuring distinct visual indicators alerting players that anti-cheat software is actively running.
-
-**Legal Team**
-- The team will ensure the product and other teams adhere to strict compliance with data protection laws.
-
-To ensure company and teams are adhering to safeguards, the following will be implemented for verifications:
-- Hire third-party audit companies on an annual basis to stress-test product to ensure no unauthorized monitoring is occurring and also to ensure no backdoor vulnerabilities exist
-- Implement surveys to track user comfortability with privacy policies while also tracking any privacy related support tickets
+- **Strict Execution Windows and Automatic Deletion:** The TrueMatch client activates only when a protected game session launches and terminates completely when the session ends. In accordance with ACM Principle 1.6 (*Respect privacy*), clear policies will specify what data is collected and how it is used [6]. Transmitted ban reports are automatically deleted from cloud servers after 30 days—or immediately following human review—and local system memory caches are cleared upon server receipt confirmation.
+- **Hard-Coded Telemetry Boundaries:** The client is hard-coded to inspect only specific process identifiers and memory signatures linked to known cheat patterns, fulfilling ACM Principle 1.6’s requirement that only the minimum personal information necessary be collected [6]. Personal files, browsing history, and unrelated applications are never scanned.
+- **Cross-Functional Team Accountability:**
+  - *Core Engineering Team:* Builds the detection engine and minimizes false positives to preserve a fair, stable gaming experience.
+  - *Security Engineering Team:* Hardens the client against kernel-level exploits and secures telemetry transmission pipelines.
+  - *UI/UX and Technical Writers:* Drafts plain-language user notices and implements clear visual indicators showing when the anti-cheat client is active.
+  - *Legal Team:* Verifies ongoing compliance with applicable data protection regulations.
+- **Verification and Auditing:** TrueMatch will hire an independent third-party auditing firm annually to stress-test the client for unauthorized monitoring or backdoor vulnerabilities, alongside user privacy surveys and support-ticket tracking.
 
 <div align="center">
 
@@ -118,49 +99,67 @@ To ensure company and teams are adhering to safeguards, the following will be im
 
 </div>
 
-- **Objective:** TrueMatch will stop cheaters quickly while making sure every ban is accurate, explained, and to ensure it’s fair
-- **Key Results (by end of year two):**
-  - 95% of confirmed cheaters are planned to be banned within 24 hours of being detected
-  - The wrongful-ban rate is to stay below 1%
-  - 100% of bans notices will exsp[lain the violation category and will explain how to appeal the ban
-  - 90% of appeals are answered within 48 hours and 100% within a couple of days
+- **Objective:** TrueMatch will stop cheaters quickly while ensuring every ban is accurate, clearly explained, and fair.
+- **Key Results (by the end of year two):**
+  - 95% of confirmed cheaters are banned within 24 hours of initial detection.
+  - The wrongful-ban rate remains below 1%.
+  - 100% of ban notices state the violation category and provide clear appeal instructions.
+  - 90% of ban appeals are answered within 48 hours, and 100% are resolved within three days.
 
-This OKR puts together both Projects 3 OKRs: one focused on banning cheaters quickly and one focused on transparency and fairness. We put them together because speed and fairness are usually paired together, and the company has to manage both at the same time. Fast bans protect honest players and the studio pays us but the issue is a wrongful fast ban is something that can ruin the trust between the gaming studio and TrueMatch. This OKR answers the exact question we are trying to answer which is “what is the appeal process for a false ban?”
+This OKR unites rapid cheat enforcement with procedural fairness and transparency. While fast bans protect honest players and fulfill studio expectations, hasty automated decisions risk wrongful bans that erode player and studio trust. This OKR directly answers TrueMatch's key question regarding how the appeal process works for a false ban.
 
-The stakeholders are players who are mainly teens and young adults between 13 and 35 and usually use older or budget PC’s; the game studios that pay for our service; TrueMatch’s reviewers, who handle the cases; and regulators that enforce the privacy laws like the California Consumer Privacy Act and COPPA. Studios want cheaters to be removed quickly, players want to be treated fairly, and reviewers are between the speed targets and the careful decisions the anti cheats make.
+**Key Stakeholders**
+- **Players:** Primarily teens and young adults aged 13–35—often playing on older, budget, or accessibility-assisted PCs—who expect fair treatment and a reliable appeal path.
+- **Game Studios:** Paying partners who rely on rapid cheater removal without losing legitimate customers to wrongful bans.
+- **TrueMatch Reviewers:** Internal specialists balancing 24-hour enforcement targets against careful, accurate case verification.
+- **Regulators:** Agencies enforcing privacy and consumer protection laws such as the California Consumer Privacy Act (CCPA) and COPPA.
 
 #### OKR2: Metric(s) with Experimentation
 
-TrueMatch will measure this OKR with four different metrics for three months with a partner studio from OKR 1.
+TrueMatch will evaluate this OKR across four metrics during a three-month pilot with a partner studio from OKR1:
 
-The first metric is ban speed and the percentage of actual cheaters getting banned within 24 hours of the first detection. Every detection and the time the ban happened is recorded automatically, so the share that meets the 24 hour window can be calced every week. The target is 95%.
+- **Ban Speed Rate:** Measures the percentage of confirmed cheaters banned within 24 hours of first detection using automated detection-to-ban timestamps (Target: ≥ 95%).
+- **Wrongful-Ban Rate:** Calculated as `(Incorrect Bans ÷ Reviewed Bans) × 100`. Each month, an independent reviewer not involved in the original decision will audit 500 randomly selected bans, combined with all bans overturned on appeal (Target: < 1%).
+- **Explanation and Appeal Coverage:** Monthly audits of 200 random ban notices verify that 100% state the violation category and appeal instructions, while automated timestamps track appeal resolution times (Targets: 100% coverage; 90% answered within 48 hours).
+- **Player Fairness Score:** A quarterly survey of 300 players across diverse ages, regions, hardware tiers, and skill levels rates three areas on a 1–10 scale: perceived ban fairness, explanation clarity, and confidence in navigating the appeal process, plus a Yes/No question on whether they know how to appeal (Target: ≥ 85% average score).
+- **Experiment Details & Evaluation:** To validate enforcement accuracy on borderline detections (cases below the model's high-confidence threshold), TrueMatch will split borderline cases into two pilot groups:
+  - **Group A:** Accounts receive an immediate automated ban identical to high-confidence detections.
+  - **Group B:** Accounts receive a temporary match suspension while a human reviewer completes final verification within 24 hours.
+  - TrueMatch will compare wrongful-ban rates, appeal reversal rates, and ban turnaround times between both groups. If Group B reduces wrongful bans while meeting the 24-hour window, the tiered review workflow will become the company standard.
 
-The second metric is the wrongful-ban rate which we calculate as incorrect bans by reviewed bans multiplied by 100. Each month a reviewer who was not actually in the original decision will re-look at 500 randomly selected bans and the ban overturned on appeal will be added to the count. The Target is below 1% this metric makes sure that the speed is quick to ban but not rewarded for having inaccuracy. 
-The third metric is the explanation and appeal coverage. Every month truematch will audit 200 random ban notices to make sure every single one names the appeal reasoning and has the instructions for their appeal instructions. Automatic timestamps will track how long each appeal takes to be solved. 
+#### OKR2: Ethical Impact
 
-The fourth metric is the player fairness score. A group of 300 players from the different ages, regions , computer types and skill levels will be asked if they wish to rate the three statements from 1 to 10 how fair TrueMatch’s bans are and how clear bans are explained and how confident they are in understanding and doing the appeal process. They will also answer yes or no if they know how to appeal. Three rating are averaged and put to a percentage with the target of 85%. The yes and no answer are reported separately.
+The primary ethical tension in OKR2 is that a strict 24-hour enforcement target creates pressure to act on incomplete evidence, risking wrongful bans against innocent players. Real-world incidents demonstrate this hazard: in 2023, Valve warned *Counter-Strike 2* players that enabling AMD’s legitimate Anti-Lag+ driver feature could trigger bans [7], and in 2021, BattlEye and Easy Anti-Cheat wrongfully banned players running standard RGB lighting control software, locking them out of purchased games [4].
 
-To test our enforcement design TrueMatch will run an experiment on borderline cases meaning that cases where the detection model is not super confident in the ban. During the pilot borderline cases will be put into two different groups. In Group A accounts are banned automatically the same way as high confidence cases. In Group B accounts get a temporary suspension and a human reviewer will need to confirm the decision within 24 hours. We will compare next to one another the wrongful ban rates with appeal reversal rate and ban speeds of both groups. If group B lowers wrongful bans while still meeting the 34 hour target the tiered process will become our standard.
+A wrongful ban inflicts lasting harm beyond a single match—players can lose paid accounts, cosmetic items, and game libraries, while streamers and esports competitors risk lost income and reputational damage. Algorithmic bias poses an additional risk: players using older hardware, accessibility controllers, or unconventional input configurations may exhibit telemetry patterns that deviate from typical training data, resulting in disproportionate false flags.
 
-#### OKR2: Ethical Impact(s)/Issue(s)
+Internal reviewers face separate ethical risks. Pressured to meet turnaround targets while inspecting sensitive player records, reviewers could misuse their authorized database access. As illustrated in *Van Buren v. United States*, legal authorization to access a system does not prevent unethical misuse—meaning a reviewer could look up a streamer's account records outside an active case without violating the CFAA unless technical restrictions block it [5]. Finally, ban explanations must balance transparency against security: overly detailed technical disclosures help cheat developers bypass detection, whereas overly vague notices leave innocent players unable to defend themselves.
 
-The main ethical issue with this OKR is that a 24-hour ban target makes a lot of pressure to act on incomplete info. When a deadline is close the company may skip careful review, and innocent players may have to pay the price. This risk is real. In 2023 Valve warned Counter-Strike 2 players that AMD’s Anti-Lad+ graphics feature could get them banned, even though it was legitimate driver software [7]. In 2021 players were banned by BattlEye and Easy Anti-Cheat because of a RGB lighting control application making games that they paid for unusable [4]. TrueMatch could make the same kind of mistakes. 
-
-A wrongful ban hurts more than one match. Players can lose their account skins and anything else that they paid for and streamers or esport players could also lose income or their own reputation. Bias is another concern. Players with older computers accessible controllers or play in wired ways during the matches can also look suspicious to the anti cheat which is trained to remember typical ways players play, so some of the groups could be banned wrongfully more than others.
-
-Reviewers face their own conflicts because they are pressured to decide quickly but expected to check carefully and they need access to player data to make the decision. Van Buren v. United States shows why that access is risky [5]. A police sergeant used his status and his official access to a license plate database to search for them for money, and the Supreme Court ruled this did not violate the Computer Fraud and Abuse Act because he was allowed to access that information. In the same way TrueMatch reviewers could look up a streamer's personal information outside of the vase and the lawe might not stop them from doing so.
-
-Finally transparency creates tension on its own. Explaining bans in detail could teach cheaters how to avoid detection better but vague explanations would make innocent players with no way to defend themselves from the ban.
+**Stakeholder Risk Assessment**
+- **Players:**
+  - *Financial (High):* Wrongful bans forfeit purchased games, in-game skins, and potential streaming or tournament income.
+  - *Privacy (Mid):* Human review requires inspecting case-specific telemetry and account logs.
+  - *Conflicting Interest (High):* Players demand instant removal of cheaters alongside zero tolerance for false positives.
+  - *Violation of Rights (High):* Permanent account termination without clear reasoning or an independent appeal denies fair due process.
+- **Game Studios:**
+  - *Financial (High):* High wrongful-ban rates drive refund demands, community backlash, and player churn.
+  - *Privacy (Low):* Studios receive aggregate enforcement metrics rather than raw player telemetry.
+  - *Conflicting Interest (High):* Balancing aggressive anti-cheat enforcement against customer retention.
+  - *Violation of Rights (Low):* Studios maintain final authority over account bans and appeals.
+- **Startup - TrueMatch:**
+  - *Financial (High):* Failing to keep wrongful bans below 1% threatens partner renewals and studio trust.
+  - *Privacy (Mid):* Unauthorized internal lookups by reviewers could trigger privacy violations and reputational harm.
+  - *Conflicting Interest (Mid):* Tension between meeting 24-hour speed benchmarks and conducting thorough human reviews.
+  - *Violation of Rights (Mid):* Unchecked reviewer permissions risk abusing authorized data access.
 
 #### OKR2: Ethical Safeguards
 
-TrueMatch will put four safeguards in place each one following its own ACM Code of Ethics principles to avoid harm (1.2) be fair and take action not to discriminate (1.4) respect privacy (1.6) and honor confidentiality (1.7) [6].
+TrueMatch will implement four safeguards aligned with ACM Principles 1.2 (*Avoid harm*), 1.4 (*Be fair and take action not to discriminate*), 1.6 (*Respect privacy*), and 1.7 (*Honor confidentiality*) [6]:
 
-The first safeguard is the tired ban process when the model is super confident the account is banned in the 24 hours. When a case is borderline the account gets a temporary suspension instead and a trained human reviewer has to make the final decision within 24 hours. This makes sure that cheaters are removed from the servers without actually permanently taking away an innocent player's account and purchases because of a model mistake. The process will be made by a machine learning engineer, a privacy lawyer and a player advisory panel of about 20 volunteers from different age regions and PC types. And it will be measured the effectiveness via the wrongful-ban rate and the share of appeals answered in 48 hours.
-
-The second safeguard is making sure there are clear explanations and independent appeals. Every ban will give a notice including the category that they are suspected of breaking and explain how they will be capable of appealing it, without actually giving the exact detection methods the cheaters would use to exploit. Every appeal will be reviewed by someone who was nit involved in the original decision. The third safeguard is fairness testing before every update. Engineers will test detection against different hardware accessibility tools and common software that are normally in pc’s such as RGB softwares computer configuration softwares and 3rd party mouse accelerators mouse and keyboard applications etc learning from the cases from [4] and [7]. TrueMatch will keep a list of allowed safe known softwares and will update it regularly with the partner studios. Monthly audits will go through the wrongful bans by hardware type and regions and any group with a higher rate will make a new review of the model.
-
-The fourth safeguard is limited reviewer access with audit logs. Reviewers will only see the data tied to their specific case names will be replaced with anonymous ID’s and every lookup will be logged automatically. An outside ethics auditor from a university computer science department or a professional group like the ACM will look at a random sample of the logs each month with the main goal of zero unsolved violations. Reviewers will also be evaluated on accuracy not just speed which can also reduce the pressure to make a quick decision. This safeguard makes sure to remove the gap that was in the Van Buren case as TrueMatch enforces limits in its own systems where the law does not.
+- **Tiered Ban and Temporary Suspension Workflow:** High-confidence detections are processed within 24 hours, whereas borderline cases trigger a temporary suspension pending confirmation by a trained human reviewer within 24 hours. Designed jointly by a machine learning engineer, a privacy lawyer, and a 20-volunteer player advisory panel across diverse ages, regions, and PC tiers, this workflow protects servers immediately without permanently revoking an innocent player's account over a model uncertainty. Effectiveness is tracked via the wrongful-ban rate and 48-hour appeal response rate.
+- **Clear Ban Notices and Independent Appeals:** Every ban notice identifies the specific violation category and provides step-by-step appeal instructions without exposing proprietary detection signatures that cheaters could exploit. Every appeal is evaluated by an independent reviewer who had no involvement in the original decision.
+- **Pre-Release Fairness and Hardware Compatibility Testing:** Prior to every update, engineers test detection models against accessibility peripherals, older budget PCs, and common background utilities (such as RGB controllers, GPU driver overlays, and mouse/keyboard software) to prevent incidents like those documented in [4] and [7]. TrueMatch maintains a regularly updated allowlist of verified safe software with partner studios and conducts monthly audits of wrongful bans segmented by hardware type and region to retrain models if disparities emerge.
+- **Role-Based Reviewer Access and External Audit Logs:** Reviewers can view only anonymized IDs and telemetry strictly tied to their assigned ticket, with every database query automatically logged. An external ethics auditor from a university computer science department or professional body such as the ACM audits a random monthly sample of access logs (Target: zero unresolved violations). Reviewers are evaluated primarily on decision accuracy rather than ticket speed, closing the internal access loophole highlighted by *Van Buren* [5].
 
 <div align="center">
 
@@ -168,54 +167,68 @@ The fourth safeguard is limited reviewer access with audit logs. Reviewers will 
 
 </div>
 
-- **Objective:** Players trust what TrueMatch does on their computers.
-- **Key Result (by the end of year three):**
-  - 85% of surveyed players rate their understanding of what TrueMatch scans and why at 7 or higher out of 10
-  - 100% of the data types the client collects appear on a public approved data list
-  - The TrueMatch silent adds less than 2% CPU usage during matches on budget midrange and high end PCs, verified by independent benchmarks.
+- **Objective:** Players understand and trust what TrueMatch does on their computers.
+- **Key Results (by the end of year three):**
+  - 85% of surveyed players rate their understanding of what TrueMatch scans and why at 7 or higher out of 10.
+  - 100% of data types collected by the client appear on a public, approved data list.
+  - The TrueMatch client adds less than 2% CPU overhead during active matches across budget, mid-range, and high-end PCs, verified by independent benchmarks.
 
-This OKR makes the individual Project 3 OKR on player consent and data access. It also supports our long-term vision of fixing two problems with kernel-level anti cheat. Performance loss and unclear data collection [2]. TrueMatch needs deep access to the players computer in order for our models to be capable of catching advanced cheats, and players will only accept that access if they understand it and trust it. This OKR answers our key question about stopping
-data leaks and trying to avoid performance degradation and it puts the transparency part of our HIT values into practice.
+This OKR operationalizes informed player consent, transparent telemetry boundaries, and low-overhead performance. Directly supporting TrueMatch's long-term vision of overcoming the two primary drawbacks of kernel-level anti-cheat—system performance degradation and opaque data collection [2]—it answers TrueMatch's key questions on preventing data leaks and preserving system performance while putting the Transparency pillar of HIT into practice.
 
-The stakeholders are players many of which are students using budget or shared family computers which have parents files the game studio depends on the anti cheat for their game and their reputation and depends on the anti cheat they choose and regulators who enforce laws like the COPPA in the U.S and the GDPR in Europe that limits what data can be collected especially from minors.
+**Key Stakeholders**
+- **Players:** Gamers—including students using budget PCs or shared family computers containing household files—who deserve informed consent and smooth gameplay.
+- **Game Studios:** Partner studios whose brand reputation and player retention depend on players trusting the bundled anti-cheat software.
+- **Regulators:** Authorities enforcing youth and consumer data privacy frameworks such as COPPA in the United States and GDPR in Europe.
 
-#### OKR3: Metric(s) with Experiments(s)
+#### OKR3: Metric(s) with Experimentation
 
-The first metric is the Player Understanding score of the percent of surveyed players who rate their understanding of the software at a 7 or higher on a 10 point scale. About 100 players will be surveyed every quarter in one week of the installation. The sample is split into about 300 different players that are in ages 13 to 17 (surveyed with the parents consent). 305 players aged 18 to 24 and 350 players 25 and older. This makes sure younger players are represented since they are the most likely to click the accept notice without actually trying to read it. The survey will ask them:
-1. On a scale of 1 to 10 how much do you understand what this anti cheat software scans on your computer?
-2. Do you know that the anti cheat software only runs while the game is open? Yes or no
-3. On a scale of 1 to 10 how comfortable are you having this software installed
-4. Have you considered uninstalling the game because of our anti cheat software Yes or No
+TrueMatch will measure this OKR across three metrics and a controlled onboarding experiment:
 
-The key result is met if at least about 85% of players rate the question at a 1 or 7 or higher. If any age group gets anything lower than a 75% then we will try and investigate why.
+- **Player Understanding Score:** Quarterly surveys administered within one week of installation measure the percentage of players rating their understanding of TrueMatch’s scanning behavior at 7 or higher on a 1–10 scale (Target: ≥ 85%; any age bracket scoring below 75% triggers a mandatory UX review). Each quarterly sample includes approximately 300 players aged 13–17 (with parental consent), 305 players aged 18–24, and 350 players aged 25+, asking:
+  1. *On a scale of 1 to 10, how well do you understand what this anti-cheat software scans on your computer?*
+  2. *Do you know that the anti-cheat software only runs while the game is open? (Yes / No)*
+  3. *On a scale of 1 to 10, how comfortable are you having this software installed?*
+  4. *Have you considered uninstalling the game because of our anti-cheat software? (Yes / No)*
+- **Data Scope Compliance Rate:** Prior to every client release, an independent cybersecurity firm inspects all network traffic from the updated build and compares every transmitted data type against TrueMatch’s public approved data list (Target: 100%; any release transmitting unlisted data is blocked until resolved).
+- **Performance Overhead Benchmark:** Before each release, an independent testing lab measures CPU utilization and frame rates with and without the TrueMatch client active across standardized budget, mid-range, and high-end test PCs, publishing the results publicly (Target: < 2% added CPU usage).
+- **Experiment Details & Evaluation:** TrueMatch will run a three-month A/B onboarding experiment inside one partner game:
+  - **Group A:** Sees a standard software installation prompt.
+  - **Group B:** Sees a concise, plain-language permission screen detailing what is scanned, when the client runs, and what data is transmitted to TrueMatch servers.
+  - Both groups complete an identical comprehension quiz after installation. If Group B achieves significantly higher comprehension (Target: ≥ 85% correct responses), the plain-language screen will be deployed across all supported titles.
 
-The second metric is data scope compliance, the % of collected data types that are on our public approved data list. Before every release an independent cybersecurity firm will do a run of the new client, see all of the traffic and then compare each data type against the list the target we are trying to get is at least 100% and any update that collects unlisted data will not be released until it is fixed.
+#### OKR3: Ethical Impact
 
-The third metric is Performance Overhead before each release an independent lab will measure CPU usage and the framerate with and without the TrueMatch silent on three different test PCs: budget mid range and high end the target is to get at least less than 2 percent added CPU usage and the result will be published. 
+The central ethical issue in OKR3 is that effective anti-cheat detection requires deep kernel-level privileges, creating the capability to access far more than cheat signatures—including personal documents, full lists of installed programs, or browsing activity. Because kernel-level anti-cheat clients are closed-source, players cannot independently inspect the code, and any security flaw at the kernel level exposes players to severe compromise.
 
-To test how well the players understand our software TrueMatch will run a three month experiment in one partner game. Half will see a short plain language screen talking about what is scanned and when the software runs and what data we take from the computers to be processed at our servers. Both the groups will take the same sort of quiz and the plain language group scores higher and goes to like lets say 85% correct answers the screen will be rolled out to every game.
+Uninformed consent compounds this risk. Most players click "Accept" on dense legal agreements without reading them. This vulnerability is especially acute for minors: for example, if a 15-year-old installs a game on a shared family PC and clicks through a standard EULA, an overly broad client could access parents' financial or personal files without valid parental consent. If TrueMatch servers were subsequently breached, exposing unnecessary personal data would harm thousands of households and damage both TrueMatch and its partner studios.
 
-#### OKR3: Ethical Impacts/Issues
+*Van Buren v. United States* underscores why legal authorization alone does not protect users: because the player technically authorized installation, collecting excessive telemetry might not violate the CFAA, yet it remains deeply unethical [5]. Finally, system performance carries an ethical fairness dimension. Kernel-level monitoring that consumes heavy CPU cycles causes frame drops and input stutter [2][3], disproportionately penalizing younger and lower-income players on budget hardware and placing them at an unfair competitive disadvantage.
 
-The main ethical issue with this OKR is that the anti-cheat software is going to need deep kernel level access to catch the advanced cheats. Once installed the software could get more than what it actually needs like personal files and a list of every program they have running or browsing activity. Because most anti-cheat software is closed source players cannot check what it scans and software with this much access can be a target for attackers if it has a security flaw in its code.
-
-Consent is another problem, players technically agree to install the software but most just click accept without actually reading the terms so their consent isn't actually informed. This is mainly worse for minors because for example lets say a 15 year old installs a new game on the family computer and accepts the terms without reading them. The software could then scan the parents documents and banking software even though the parents never agreed to anything. In the second scenario TrueMatch servers are breached and personal data that never needed to be collected is then released and then it can cause harm to both the thousands of players and the reputation of both TrueMatch and the Game Studio paying us.
-
-Van Buren v. The United States shows why the law alone will not protect players [5]. The Supreme Court ruled that accessing info you are authorized to access even if it's for improper use does not violate the Computer fraud and Abuse act. This same type of logic also goes with TrueMatch. Since every player is authorized to install software collecting more data than necessary, it may not be 100% illegal but it's still very unethical.
-
-Performance is also an ethical issue because kernel level anti cheats can use the expensive parts of a CPU and cause lag or even stutters in games where even small changes can affect the players performance heavily [2][3]. Players paid for their hardware and those budget computers who are usually younger and lower income are usually hit the hardest this can put them at a competitive disadvantage which isn't fair to the plates who our product is made to protect.
+**Stakeholder Risk Assessment**
+- **Players:**
+  - *Financial (Low):* No direct cost, though severe performance overhead can degrade hardware usability.
+  - *Privacy (High):* Kernel-level access on shared or personal PCs creates high exposure if telemetry is over-collected or breached, particularly for minors.
+  - *Conflicting Interest (High):* Players want cheat-free matches without sacrificing system speed or household data privacy.
+  - *Violation of Rights (High):* Dense legal agreements obscure true system access, undermining meaningful informed consent.
+- **Game Studios:**
+  - *Financial (High):* Player boycotts over invasive anti-cheat permissions or frame-rate drops directly reduce game sales and active player counts.
+  - *Privacy (Low):* Studios do not directly store raw player kernel telemetry.
+  - *Conflicting Interest (Mid):* Studios want strong cheat prevention without triggering community pushback over kernel access.
+  - *Violation of Rights (Low):* Studios rely on TrueMatch’s compliance certifications to meet platform and regulatory rules.
+- **Startup - TrueMatch:**
+  - *Financial (High):* Non-compliance with GDPR/COPPA or high CPU overhead would disqualify TrueMatch from major AAA studio contracts.
+  - *Privacy (High):* Collecting unlisted data or suffering a telemetry breach carries severe regulatory fines and loss of trust.
+  - *Conflicting Interest (Mid):* Balancing deeper detection visibility against strict data minimization and a < 2% CPU budget.
+  - *Violation of Rights (Low):* Enforcing code-level boundaries prevents unauthorized overreach.
 
 #### OKR3: Ethical Safeguards
 
-These safeguards follow ACM Code of principal 1.6 which says only the minimum personal info is necessary should be collected and principal 2.8 which says that a system being accessible does not mean someone is authorized to use it [6]. A player installing TrueMatch doesn't give us permission to access everything on their computer.
+TrueMatch will enforce four safeguards grounded in ACM Principles 1.6 (*Respect privacy*—collecting only the minimum necessary personal data) and 2.8 (*Access computing and communication resources only when authorized*—recognizing that technical capability does not equal ethical authorization) [6]:
 
-The first same guard is a plain language permission screen that is seen before the installation. Instead of a long legal agreement players can see a short screen explaining how the software scans when it runs and what data we take from their computers to be sent to our servers. Players under the age of 18 see a much simpler version and parents can view the same info through a link. The screen will also be designed by a user interface designer, a privacy lawyer and an advisory group of at least 15 players from different age groups and it will be tested through experiments as said above. Its effectiveness is measured by the quiz with a foal of 85% correct answers.
-
-The second safeguard is a public approved data list with independent audits. The client can only get data that are on the public list. An independent security firm will check every update and TrueMatch will publish yearly reports to show their transparency with the data that was collected, how long they kept it for what issues were found and our performance bench marks. Effectiveness is measured by the data SCope compliance metric and the number of the adits that we issue found every year and we want to see it decrease over the time.
-
-The third safeguard is enforcing limits in the code itself, not just in its policy. The client starts only when the game is actually opened and shuts down completely when the game closes. It is made to be hard coded to look only at processes and memory linked to known cheat patterns and never at personal files browsing history or anything else. Basic detection runs on the players device and flagged reports are then deleted by 30 days unless an appeal is open. Writing these limits into the software means that the gate from the Van Buren case is enforced by code not just by a promise.
-
-The fourth safeguard protects security and performance TrueMatch will hire a third party firm for yearly penetration testing and run a bug program so any sort of vulnerabilities are found before attackers find them. Every release will also need to pass the 2% CPU benchmark on budget hardware so that players with older hardware are not left out.
+- **Plain-Language Pre-Installation Permission Screen:** Before installation, players see a concise, plain-language summary explaining what the client scans, when it runs, and what data leaves their device, alongside a simplified youth notice and a direct parental-information link for players under 18. Co-designed by a UI designer, a privacy lawyer, and a 15-player advisory group across age brackets, its effectiveness is measured via the post-install comprehension quiz (Target: ≥ 85% correct).
+- **Public Approved Data List and Annual Transparency Reports:** The client is restricted strictly to data types published on TrueMatch’s public approved list. An independent cybersecurity firm verifies compliance before every update, and TrueMatch publishes annual transparency reports detailing collected data categories, retention timelines, audit findings, and benchmark results. Effectiveness is measured via the 100% Data Scope Compliance rate and a year-over-year reduction in audit findings.
+- **Code-Enforced Execution and Scope Boundaries:** Rather than relying solely on policy promises, the client is hard-coded to launch only when a protected game opens, terminate completely when the game closes, and inspect only memory and processes tied to known cheat signatures—never personal files or browsing history. Lightweight checks run locally on the player's PC, and flagged cloud reports are deleted within 30 days unless frozen for an active appeal, enforcing *Van Buren’s* "gate" directly in software architecture [5].
+- **Independent Penetration Testing, Bug Bounty, and CPU Gating:** TrueMatch will fund annual third-party penetration tests and maintain a public bug bounty program to catch kernel or transmission vulnerabilities before attackers can exploit them. Additionally, any build exceeding the 2% CPU overhead ceiling on budget test hardware is blocked from release so players on older PCs are never competitively disadvantaged.
 
 ## **Cultural Policy**
 
