@@ -1,4 +1,5 @@
-# **Ethical Business Plan**
+# **Entrepreneurship & Ethics**
+#### **By Hassan Akhar Abdul Qayyum, Julio Reyes, Shasang Lama, Alex Subuyuj**
 
 ### **Company Name:** TrueMatch
 
